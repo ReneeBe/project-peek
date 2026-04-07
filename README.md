@@ -2,7 +2,7 @@
 
 A tiny React component that shows project details in a modal when clicked — description, demo link, GitHub repo, and blog post link. Zero dependencies beyond React.
 
-**[Live demo →](https://reneebe.github.io/project-peek/)**
+**[Live demo →](https://reneebe.github.io/project-peek/)** · **[npm →](https://www.npmjs.com/package/project-peek)**
 
 Day 14 of my [50 projects challenge](https://reneebe.github.io).
 
